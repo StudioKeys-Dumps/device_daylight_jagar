@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2014-2026 The BlissRoms Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="bliss_maintainer">StudioKeys</string>
+
+    <!-- CPU name -->
+    <string name="config_cpu_name" translatable="false">MediaTek Helio G99</string>
+</resources>

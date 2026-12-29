@@ -4,4 +4,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_jagar.mk
+    $(LOCAL_DIR)/bliss_jagar.mk

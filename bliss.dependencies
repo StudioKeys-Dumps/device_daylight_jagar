@@ -1,0 +1,14 @@
+[
+  {
+    "repository": "StudioKeys-Dumps/device_mediatek_sepolicy_vndr",
+    "target_path": "device/mediatek/sepolicy_vndr"
+  },
+  {
+    "repository": "LineageOS/android_hardware_mediatek",
+    "target_path": "hardware/mediatek"
+  },
+  {
+    "repository": "LineageOS/android_kernel_daylight_mt6789",
+    "target_path": "kernel/daylight/mt6789"
+  }
+]

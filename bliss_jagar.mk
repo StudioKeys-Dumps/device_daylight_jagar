@@ -10,10 +10,13 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base.mk)
 # Inherit from device makefile.
 $(call inherit-product, device/daylight/jagar/device.mk)
 
-# Inherit some common LineageOS stuff.
-$(call inherit-product, vendor/lineage/config/common_full_tablet_wifionly.mk)
+# Inherit some common Bliss stuff.
+$(call inherit-product, vendor/bliss/config/common_full_tablet_wifionly.mk)
 
-PRODUCT_NAME := lineage_jagar
+# GApps Architecture
+GAPPS_ARCH := arm64
+
+PRODUCT_NAME := bliss_jagar
 PRODUCT_DEVICE := jagar
 PRODUCT_MANUFACTURER := Daylight
 PRODUCT_BRAND := Daylight

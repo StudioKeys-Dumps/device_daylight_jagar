@@ -22,6 +22,7 @@
             android:theme="@style/Theme.SetupWizard">
             <intent-filter>
                 <action android:name="org.lineageos.settings.device.SUW_SETTINGS" />
+                <action android:name="org.blissroms.settings.device.SUW_SETTINGS" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>
